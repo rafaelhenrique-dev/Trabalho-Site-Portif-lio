@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="shortcut icon" href="img/phone-solid-full.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" 
+    referrerpolicy="no-referrer" 
+    /> <!--Importação da bibliotece Font Awesome via CDN-->
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Rafael <span id="white">Henrique</span></h1>
+            <ul id="menu">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="sobremim.html"><i class="fa-solid fa-circle-user"></i> Sobre mim</a></li>
+                <li><a href="formedu.html"><i class="fa-solid fa-graduation-cap"></i> Formações Educacionais</a></li>
+                <li><a href="portifolio.html"><i class="fa-brands fa-github"></i> Portifólio</a></li>
+                <li><a href="contato.html" class="active" ><i class="fa-solid fa-phone"></i> Contato</a></li>
+            </ul>
+        </header>
+        
+        <div class="contatos"> <!--Div para armazenar o contéudo principal da página de CONTATOS!-->
+            <h1><strong><i class="fa-solid fa-phone"></i> CONTATO</strong></h1>
+            <h2>Você pode me encontrar nos canais abaixo:</h2>
+            <a href="https://www.instagram.com/rafael._.henriquee/" target="_blank" id="instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="https://wa.me/5538999271335" target="_blank" id="whatsapp"><i class="fa-brands fa-whatsapp"></i> Whatsapp</a>
+            <a href="https://github.com/rafaelhenrique-dev" target="_blank" id="github"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/rafael-henrique-souza-silveira-820868380/" target="_blank" id= "linkedin"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="mailto:rafaelhhenriquex@gmail.com?subject=Mail from Our Site" target="_blank" id="email"><i class="fa-solid fa-envelope"></i> Email</a>
+        </div>
+    </main>
+        <div class="formcontato">
+            <h1 id="titulo-form">Envie Sua Mensagem</h1>
+            <div class="campos">
+                <form action="#">
+                    <label for="nome-completo">Nome Completo: *</label><br>
+                    <input type="text" id="nome-completo" name="nome-completo" placeholder="Insira seu nome completo" required>
+
+                    <label for="email">Email: *</label><br>
+                    <input type="text" name="email-form" id="email-form" placeholder="Insira seu email" required><br>
+
+                    <label for="mensagem">Caixa de Mensagem: *</label><br>
+                    <textarea name="mensagem" id="mensagem" rows="6" cols="50" placeholder="Escreva sua Mensagem" required></textarea><br>
+
+                    <input type="submit" value="Enviar" class="botao-submit">
+                </form>
+            </div>
+        </div>
+    <footer>
+            Todos os direitos reservados - Rafael Henrique Souza Silveira
+    </footer>
+</body>
+</html>
